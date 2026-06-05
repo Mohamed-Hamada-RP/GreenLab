@@ -1,0 +1,6 @@
+node_modules/
+dist/
+greenlab.db
+greenlab.db-wal
+greenlab.db-shm
+.env

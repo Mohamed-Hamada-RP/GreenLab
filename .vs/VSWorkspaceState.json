@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.angular\\cache\\17.3.17\\vite\\deps",
+    "\\src\\app",
+    "\\src\\app\\layouts",
+    "\\src\\app\\models",
+    "\\src\\app\\pages",
+    "\\src\\app\\services",
+    "\\src\\app\\{pages",
+    "\\src\\app\\{pages\\{login,register,dashboard,labs,lab-detail},components",
+    "\\src\\app\\{pages\\{login,register,dashboard,labs,lab-detail},components\\{sidebar,topbar},services,models,layouts"
+  ],
+  "SelectedNode": "\\angular.json",
+  "PreviewInSolutionExplorer": false
+}
